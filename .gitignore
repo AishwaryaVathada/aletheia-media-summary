@@ -1,0 +1,23 @@
+# Virtual environment
+aletheia-env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Environment / secrets
+.env
+
+# Model cache (downloaded by HuggingFace at runtime)
+~/.cache/huggingface/
+
+# Runtime outputs (provenance logs)
+data/outputs/
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
